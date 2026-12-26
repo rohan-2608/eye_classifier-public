@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# Training images (not committed)
+images/
+
+# Debug output
+crop_debug/
+
+# Dataset, weights and run outputs (not public)
+labels.csv
+captured_frames/
+*.pth
+*.pt
